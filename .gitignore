@@ -1,16 +1,21 @@
+# dependencies
 node_modules/
-<<<<<<< HEAD
-**/node_modules/
+
+# environment variables
 .env
 .env.*
 !.env.example
+
+# build files
 dist/
 build/
+
+# vite cache
+.vite/
+
+# logs
 *.log
+
+# macOS and editor files
 .DS_Store
 .vscode/
-=======
-.env
-.DS_Store
-dist/
->>>>>>> origin/main
