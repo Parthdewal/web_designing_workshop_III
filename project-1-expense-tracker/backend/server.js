@@ -6,7 +6,6 @@ app.use(cors());
 app.use(express.json());
 let expenses = [];
 let nextId = 1;
-
 // Home route
 app.get("/", (req, res) => {
   res.send("Expense Tracker Backend is running!");
