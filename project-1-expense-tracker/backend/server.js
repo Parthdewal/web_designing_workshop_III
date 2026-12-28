@@ -12,7 +12,6 @@ app.get("/", (req, res) => {
 app.get("/api/expenses", (req, res) => {
   res.json(expenses);
 });
-// Add a new expense
 app.post("/api/expenses", (req, res) => {
   const { title, amount, category } = req.body;
 
