@@ -11,7 +11,6 @@ app.get("/", (req, res) => {
     res.send("Student Management System API is running!");
 });
 app.use("/api/students", studentRoutes);
-
 // Server
 const PORT = process.env.PORT || 5001;
 
