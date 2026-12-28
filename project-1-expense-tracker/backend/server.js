@@ -23,7 +23,6 @@ app.post("/api/expenses", (req, res) => {
     amount: Number(amount),
     category,
   };
-
   expenses.push(newExpense);
   res.status(201).json(newExpense);
 });
