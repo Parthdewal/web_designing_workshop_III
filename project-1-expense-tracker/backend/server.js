@@ -17,7 +17,6 @@ app.post("/api/expenses", (req, res) => {
   if (!title || !Number.isFinite(Number(amount)) || Number(amount) <= 0 || !category) {
     return res.status(400).json({ message: "Please provide valid expense details." });
   }
-
   const newExpense = {
     id: nextId++,
     title: title.trim(),
