@@ -9,7 +9,6 @@ let nextId = 1;
 app.get("/", (req, res) => {
   res.send("Expense Tracker Backend is running!");
 });
-// Get all expenses
 app.get("/api/expenses", (req, res) => {
   res.json(expenses);
 });
