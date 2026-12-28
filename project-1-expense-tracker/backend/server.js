@@ -32,7 +32,6 @@ app.delete("/api/expenses/:id", (req, res) => {
   if (!existingExpense) {
     return res.status(404).json({ message: "Expense not found." });
   }
-
   expenses = expenses.filter((expense) => expense.id !== id);
   res.json({ message: "Expense deleted successfully." });
 });
