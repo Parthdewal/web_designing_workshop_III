@@ -29,7 +29,6 @@ app.post("/api/expenses", (req, res) => {
 app.delete("/api/expenses/:id", (req, res) => {
   const id = Number(req.params.id);
   const existingExpense = expenses.find((expense) => expense.id === id);
-
   if (!existingExpense) {
     return res.status(404).json({ message: "Expense not found." });
   }
