@@ -35,7 +35,6 @@ app.delete("/api/expenses/:id", (req, res) => {
   expenses = expenses.filter((expense) => expense.id !== id);
   res.json({ message: "Expense deleted successfully." });
 });
-
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
