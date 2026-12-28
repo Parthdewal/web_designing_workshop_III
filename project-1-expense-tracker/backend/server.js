@@ -4,7 +4,6 @@ const app = express();
 const PORT = 3000;
 app.use(cors());
 app.use(express.json());
-// Temporary expense data (no database)
 let expenses = [];
 let nextId = 1;
 
