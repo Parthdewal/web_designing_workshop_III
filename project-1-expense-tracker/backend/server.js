@@ -26,7 +26,6 @@ app.post("/api/expenses", (req, res) => {
   expenses.push(newExpense);
   res.status(201).json(newExpense);
 });
-// Delete an expense
 app.delete("/api/expenses/:id", (req, res) => {
   const id = Number(req.params.id);
   const existingExpense = expenses.find((expense) => expense.id === id);
