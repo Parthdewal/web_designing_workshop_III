@@ -6,7 +6,6 @@ const studentRoutes = require("./routes/studentRoutes");
 const app = express();
 app.use(cors());
 app.use(express.json());
-// Database Connection
 connectDB();
 
 // Routes
