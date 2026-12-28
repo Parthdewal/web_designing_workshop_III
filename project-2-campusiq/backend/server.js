@@ -10,7 +10,6 @@ connectDB();
 app.get("/", (req, res) => {
     res.send("Student Management System API is running!");
 });
-
 app.use("/api/students", studentRoutes);
 
 // Server
