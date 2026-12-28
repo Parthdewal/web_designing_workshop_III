@@ -7,7 +7,6 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 connectDB();
-// Routes
 app.get("/", (req, res) => {
     res.send("Student Management System API is running!");
 });
