@@ -11,7 +11,6 @@ app.use("/api/food", foodRoutes);
 app.get("/", (req, res) => {
   res.send("Welcome to QuickBite API!");
 });
-// Health check route
 app.get("/api/health", (req, res) => {
   res.json({
     success: true,
