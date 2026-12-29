@@ -137,5 +137,4 @@ const seedFood = async () => {
     process.exit(1);
   }
 };
-
 seedFood();
