@@ -2,7 +2,6 @@ require("dotenv").config();
 const mongoose = require("mongoose");
 const connectDB = require("./config/db");
 const FoodItem = require("./models/FoodItem");
-
 const foodItems = [
   {
     name: "Cheese Burst Pizza",
