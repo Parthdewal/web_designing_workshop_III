@@ -5,7 +5,6 @@ const connectDB = require("./config/db");
 const foodRoutes = require("./routes/foodRoutes");
 const app = express();
 const PORT = process.env.PORT || 5001;
-
 // Middleware
 app.use(cors());
 app.use(express.json());
