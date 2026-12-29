@@ -17,7 +17,6 @@ app.get("/api/health", (req, res) => {
     message: "QuickBite backend is running successfully"
   });
 });
-
 // Connect to MongoDB and start server
 const startServer = async () => {
   try {
