@@ -128,7 +128,6 @@ const seedFood = async () => {
   try {
     await connectDB();
     const result = await FoodItem.insertMany(foodItems);
-
     console.log(`${result.length} new food items added successfully!`);
 
     await mongoose.disconnect();
