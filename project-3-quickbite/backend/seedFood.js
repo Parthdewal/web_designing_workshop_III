@@ -124,7 +124,6 @@ const foodItems = [
     isAvailable: true
   }
 ];
-
 const seedFood = async () => {
   try {
     await connectDB();
