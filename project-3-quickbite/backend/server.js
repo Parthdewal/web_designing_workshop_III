@@ -20,7 +20,6 @@ app.get("/api/health", (req, res) => {
 const startServer = async () => {
   try {
     await connectDB();
-
     app.listen(PORT, () => {
       console.log(`QuickBite server running on port ${PORT}`);
     });
