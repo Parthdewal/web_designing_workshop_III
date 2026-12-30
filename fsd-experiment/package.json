@@ -1,0 +1,9 @@
+{
+  "name": "fsd-experiment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FSD Node.js, Express, GraphQL and MongoDB experiments and assignments",
+  "scripts": {
+    "help": "node -e \"console.log('Open an experiment or assignment folder and follow its README')\""
+  }
+}

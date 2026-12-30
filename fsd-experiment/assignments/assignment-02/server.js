@@ -1,0 +1,6 @@
+const express=require('express');const path=require('path');const app=express();app.use(express.json());app.use(express.static(path.join(__dirname,'public')));
+let books=[{id:1,title:'The Alchemist',author:'Paulo Coelho',year:1988},{id:2,title:'Wings of Fire',author:'A.P.J. Abdul Kalam',year:1999}];let id=3;
+app.get('/api/books',(q,s)=>s.json(books));app.post('/api/books',(q,s)=>{const {title,author,year}=q.body;if(!title||!author)return s.status(400).json({error:'Title and author are required'});const b={id:id++,title,author,year:Number(year)||null};books.push(b);s.status(201).json(b)});
+app.put('/api/books/:id',(q,s)=>{const b=books.find(x=>x.id===+q.params.id);if(!b)return s.status(404).json({error:'Book not found'});Object.assign(b,q.body,{id:b.id});s.json(b)});
+app.delete('/api/books/:id',(q,s)=>{const i=books.findIndex(x=>x.id===+q.params.id);if(i<0)return s.status(404).json({error:'Book not found'});s.json(books.splice(i,1)[0])});
+app.listen(3004,()=>console.log('Library app: http://localhost:3004'));
